@@ -19,3 +19,10 @@ Default:
 ```
 3000
 ```
+
+## Modifing
+
+You can modify this project by:
+* Changing the prompt format in `src/main.rs`
+* Editing UI in `static/index.html`
+* Installing different AI models
