@@ -1,4 +1,4 @@
-## ResumeBoost AI
+# ResumeBoost AI
 
 ResumeBoost AI is a fully local AI-powered resume bullet generator.
 
