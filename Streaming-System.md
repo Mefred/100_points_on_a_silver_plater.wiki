@@ -1,4 +1,4 @@
-## Streaming System
+# Streaming System
 
 ResumeBoost AI uses streamed responses from Ollama.
 
