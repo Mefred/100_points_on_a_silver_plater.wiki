@@ -1,4 +1,4 @@
-# ResumeBoost AI
+# Resumio
 
 Resumio is a fully local AI-powered resume bullet generator.
 
