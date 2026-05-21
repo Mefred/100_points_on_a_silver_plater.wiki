@@ -1,6 +1,6 @@
 # ResumeBoost AI
 
-ResumeBoost AI is a fully local AI-powered resume bullet generator.
+Resumio is a fully local AI-powered resume bullet generator.
 
 It helps transform rough experience descriptions into polished resume bullets using local LLMs through Ollama.
 
