@@ -1,6 +1,6 @@
 # Streaming System
 
-ResumeBoost AI uses streamed responses from Ollama.
+Resumio uses streamed responses from Ollama.
 
 This allows bullets to appear live while generating.
 
